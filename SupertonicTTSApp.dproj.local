@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>2026/02/25 10:50:59.000.401,=C:\supertonic-main\delphi_vcl\uProviderOptions.pas</Transaction>
+    <Transaction>2026/02/25 10:50:59.000.369,=C:\supertonic-main\delphi_vcl\uOnnxRuntimeWrapper.pas</Transaction>
+    <Transaction>2026/02/25 10:50:59.000.329,=C:\supertonic-main\delphi_vcl\uOnnxRuntimeApi.pas</Transaction>
+    <Transaction>2026/02/25 10:51:58.000.264,C:\supertonic-main\delphi_vcl\uOnnxRuntimeApi.pas=</Transaction>
+    <Transaction>2026/02/27 09:52:55.000.427,C:\study\supertonic_delphi_vcl\uProviderOptions.pas=</Transaction>
+    <Transaction>2026/02/27 09:54:45.000.431,C:\study\supertonic_delphi_vcl\uOnnxRuntimeWrapper.pas=</Transaction>
+    <Transaction>2026/02/27 09:55:42.000.843,=C:\study\supertonic_delphi_vcl\onnx_runtime\uOnnxRuntimeWrapper.pas</Transaction>
+    <Transaction>2026/02/27 09:55:42.000.810,=C:\study\supertonic_delphi_vcl\onnx_runtime\uOnnxRuntimeApi.pas</Transaction>
+  </Transactions>
+</BorlandProject>
